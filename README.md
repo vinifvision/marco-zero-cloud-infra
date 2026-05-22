@@ -10,8 +10,8 @@ Este repositório contém a arquitetura e os scripts de configuração para o pr
 
 ### A infraestrutura foi desenhada utilizando Virtual Networks (VNet) com sub-redes segregadas:
 
-- App-Subnet (Vitrine): Máquina Virtual Ubuntu rodando Node.js gerenciado pelo PM2, com Nginx atuando como Reverse Proxy recebendo tráfego HTTP/HTTPS.
-- Data-Subnet (Cofre): Máquina Virtual Ubuntu rodando MySQL. Sem IP Público, totalmente isolada da internet.
+- App-Subnet: Máquina Virtual Ubuntu rodando Node.js gerenciado pelo PM2, com Nginx atuando como Reverse Proxy recebendo tráfego HTTP/HTTPS.
+- Data-Subnet: Máquina Virtual Ubuntu rodando MySQL. Sem IP Público, totalmente isolada da internet.
 
 ## 🔒 Destaques de Segurança (Bastion Host)
 
